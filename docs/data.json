@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-16T14:09:43+00:00",
-  "period": "Oct 18 – Nov 16, 2026",
-  "summary": "Volvo crisis spans Nordic region: 2,500 Danish jobs cut; Swedish Volvo Cars also planning cuts amid revenue decline.",
+  "generated_at": "2026-11-23T16:44:08+00:00",
+  "period": "Oct 25 – Nov 23, 2026",
+  "summary": "Fortnox cutting 200 Swedish jobs despite 5B kr AI investment signals tech restructuring amid automation.",
   "insights": [
-    "Volvo crisis spans Nordic region: 2,500 Danish jobs cut; Swedish Volvo Cars also planning cuts amid revenue decline.",
-    "AI automation drives Swedish layoffs: Fortnox cutting 200 jobs despite 5B kr AI investment; broader tech sector restructuring.",
-    "Manufacturing and energy sector stress: Danish Rambøll 400 cuts; Swedish energy/industrial firms (Mälarenergi, Lessebo) reducing capacity.",
-    "Banking sector consolidation: Danske Bank eliminating 106 positions; financial services restructuring across both countries."
+    "Fortnox cutting 200 Swedish jobs despite 5B kr AI investment signals tech restructuring amid automation.",
+    "Denmark facing major layoffs: 400 at Rambøll, 180 at Vestas, plus Danske Bank cuts indicate structural challenges.",
+    "Ecco's factory closures in Portugal/Vietnam show Nordic companies reshoring or consolidating global operations.",
+    "Swedish energy/industrial sectors shedding jobs; Mälarenergi reducing 40 roles without layoffs suggests attrition strategies."
   ],
   "countries": [
     {
@@ -14,65 +14,27 @@
       "code": "SE",
       "layoff_level": "high",
       "layoff_score": 1.0,
-      "events": 10,
-      "vacancies": 155,
+      "events": 6,
+      "vacancies": 141,
       "vacancies_url": "https://arbetsformedlingen.se/platsbanken/annonser?q=Data%2FIT",
-      "headline": "AI-uppsägningar 2026 hittills: 121 401 tjänster i USA och vilka som drabbats - Invezz",
-      "headline_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS3NzWVA4bFpVeWdiMXdrZmdtVU5PcVBXZHZCd1JHWkY4c0c0RjA3V3NMMGFjaThlZ1Flc1FncHMxaklZMWVmX3JYUmZBZmc4eHVSMTN5ckVXN3M4M2lKOHR0eEJPZy1fSTlQQzYxR3EzTUdTQXpOeUxNOVlyd1EyV1RpMUg4N1R0djY0OXUxMk9WZGI1N0NQeDNiaUp0am5wRUh3cl9QNEZ1WTkzTzdZbm5RMXhtbVdX?oc=5",
-      "summary": "Major layoffs across tech (Fortnox 200), finance (Länsförsäkringar 400), automotive (Volvo Cars), and energy sectors; AI-driven cuts notable."
+      "headline": "Fortnox varslar 200 personer under miljardsatsning på AI - Sveriges Radio",
+      "headline_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX3FtWHQySFF4cUpmMHFSdi1TOHlhWjJ0ZkJUYjJEcFM4aEk0R0xBcU5UWHFKMzBQUVA3UWh6Z2VydzZ6Y2EyTWItenluTDFtdGNkc0FmWUZ4XzdTdW1lVWdMQW1hb2E5Mmk4UnlQOVAxRDZyc1g1Zmt2aE5vNXhKQzhnX1ZFOGloQXZfY2tWcjg2YUJyX19F?oc=5",
+      "summary": "Fortnox leading AI-driven restructuring (200 jobs), plus bankruptcies and sector-wide adjustments totaling 500+ positions."
     },
     {
       "name": "Denmark",
       "code": "DK",
-      "layoff_level": "elevated",
-      "layoff_score": 0.5,
-      "events": 5,
-      "vacancies": 115,
+      "layoff_level": "high",
+      "layoff_score": 0.67,
+      "events": 4,
+      "vacancies": 118,
       "vacancies_url": "https://www.jobindex.dk/jobsoegning?q=AI",
-      "headline": "Volvo i kæmpe krise : Fyrer 2500 ansatte – Ekstra Bladet",
-      "headline_url": "https://ekstrabladet.dk/penge/volvo-i-kaempe-krise-fyrer-2500-ansatte/11329836",
-      "summary": "Volvo crisis (2,500) dominates; Danske Bank (106), Rambøll (400), and Vestas (180) also restructuring; manufacturing exits (Ecco)."
+      "headline": "Rambøll will lay off 400 employees - The Copenhagen Post",
+      "headline_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLMXFzWEZsQUZTdlF3eDFFanJtY2xySl9sWjFCdm1oTjltdVQ4SEI0T1doUnN6WHJtUHcyRkplX3hSVjdHNzJfbXVwS3BWZkxMaUVlTmk0OUNQcHdWMWFKR05hN0JnS0c5TmYwbFJiTmdhaUJ1YkJPOEZjeWhMdw?oc=5",
+      "summary": "Major announcements from Rambøll (400), Vestas (180), and Danske Bank signal broad economic retrenchment and consolidation."
     }
   ],
   "events": [
-    {
-      "company": "Volvo",
-      "country": "Denmark",
-      "city": null,
-      "type": "layoff",
-      "jobs_affected": 2500,
-      "title": "Volvo i kæmpe krise : Fyrer 2500 ansatte – Ekstra Bladet",
-      "url": "https://ekstrabladet.dk/penge/volvo-i-kaempe-krise-fyrer-2500-ansatte/11329836",
-      "date": "2026-10-23",
-      "sources": [
-        {
-          "title": "Volvo i kæmpe krise : Fyrer 2500 ansatte – Ekstra Bladet",
-          "url": "https://ekstrabladet.dk/penge/volvo-i-kaempe-krise-fyrer-2500-ansatte/11329836",
-          "date": "2026-10-23",
-          "source": "GDELT: Denmark"
-        }
-      ],
-      "title_en": "Volvo in severe crisis: laying off 2,500 employees"
-    },
-    {
-      "company": null,
-      "country": "Sweden",
-      "city": null,
-      "type": "layoff",
-      "jobs_affected": 401,
-      "title": "AI-uppsägningar 2026 hittills: 121 401 tjänster i USA och vilka som drabbats - Invezz",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS3NzWVA4bFpVeWdiMXdrZmdtVU5PcVBXZHZCd1JHWkY4c0c0RjA3V3NMMGFjaThlZ1Flc1FncHMxaklZMWVmX3JYUmZBZmc4eHVSMTN5ckVXN3M4M2lKOHR0eEJPZy1fSTlQQzYxR3EzTUdTQXpOeUxNOVlyd1EyV1RpMUg4N1R0djY0OXUxMk9WZGI1N0NQeDNiaUp0am5wRUh3cl9QNEZ1WTkzTzdZbm5RMXhtbVdX?oc=5",
-      "date": "2026-11-12",
-      "sources": [
-        {
-          "title": "AI-uppsägningar 2026 hittills: 121 401 tjänster i USA och vilka som drabbats - Invezz",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS3NzWVA4bFpVeWdiMXdrZmdtVU5PcVBXZHZCd1JHWkY4c0c0RjA3V3NMMGFjaThlZ1Flc1FncHMxaklZMWVmX3JYUmZBZmc4eHVSMTN5ckVXN3M4M2lKOHR0eEJPZy1fSTlQQzYxR3EzTUdTQXpOeUxNOVlyd1EyV1RpMUg4N1R0djY0OXUxMk9WZGI1N0NQeDNiaUp0am5wRUh3cl9QNEZ1WTkzTzdZbm5RMXhtbVdX?oc=5",
-          "date": "2026-11-12",
-          "source": "Google News SE: uppsägningar"
-        }
-      ],
-      "title_en": "AI layoffs 2026 so far: 121,401 jobs in USA and affected sectors"
-    },
     {
       "company": null,
       "country": "Denmark",
@@ -97,19 +59,19 @@
       "country": "Sweden",
       "city": null,
       "type": "layoff",
-      "jobs_affected": 400,
-      "title": "Länsförsäkringar varslar 400 personer - SVT Nyheter",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sdWZoQWZkcUgtMm1nQmRMQVZDVHJyaVpsd21xRjQ1UVItc2xmVVpYSTV4YnJNMUpmU3psMGVRa3ZBU3RNa3dMejdEY2d1RUVYTnZmakg4Y1NweUNacFlkelNxNjU0Z2Y0ZmF2UnQwZ1BKSHV2Ym9zTHZIV2w?oc=5",
-      "date": "2026-10-19",
+      "jobs_affected": 200,
+      "title": "Fortnox varslar 200 personer under miljardsatsning på AI - Sveriges Radio",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX3FtWHQySFF4cUpmMHFSdi1TOHlhWjJ0ZkJUYjJEcFM4aEk0R0xBcU5UWHFKMzBQUVA3UWh6Z2VydzZ6Y2EyTWItenluTDFtdGNkc0FmWUZ4XzdTdW1lVWdMQW1hb2E5Mmk4UnlQOVAxRDZyc1g1Zmt2aE5vNXhKQzhnX1ZFOGloQXZfY2tWcjg2YUJyX19F?oc=5",
+      "date": "2026-11-16",
       "sources": [
         {
-          "title": "Länsförsäkringar varslar 400 personer - SVT Nyheter",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sdWZoQWZkcUgtMm1nQmRMQVZDVHJyaVpsd21xRjQ1UVItc2xmVVpYSTV4YnJNMUpmU3psMGVRa3ZBU3RNa3dMejdEY2d1RUVYTnZmakg4Y1NweUNacFlkelNxNjU0Z2Y0ZmF2UnQwZ1BKSHV2Ym9zTHZIV2w?oc=5",
-          "date": "2026-10-19",
-          "source": "Google News SE: uppsägningar"
+          "title": "Fortnox varslar 200 personer under miljardsatsning på AI - Sveriges Radio",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX3FtWHQySFF4cUpmMHFSdi1TOHlhWjJ0ZkJUYjJEcFM4aEk0R0xBcU5UWHFKMzBQUVA3UWh6Z2VydzZ6Y2EyTWItenluTDFtdGNkc0FmWUZ4XzdTdW1lVWdMQW1hb2E5Mmk4UnlQOVAxRDZyc1g1Zmt2aE5vNXhKQzhnX1ZFOGloQXZfY2tWcjg2YUJyX19F?oc=5",
+          "date": "2026-11-16",
+          "source": "Google News SE: varsel"
         }
       ],
-      "title_en": "Länsförsäkringar warns 400 people"
+      "title_en": "Fortnox warns 200 positions amid billion-krona AI investment"
     },
     {
       "company": null,
@@ -136,25 +98,6 @@
       "city": null,
       "type": "layoff",
       "jobs_affected": 200,
-      "title": "Fortnox varslar 200 personer under miljardsatsning på AI - Sveriges Radio",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX3FtWHQySFF4cUpmMHFSdi1TOHlhWjJ0ZkJUYjJEcFM4aEk0R0xBcU5UWHFKMzBQUVA3UWh6Z2VydzZ6Y2EyTWItenluTDFtdGNkc0FmWUZ4XzdTdW1lVWdMQW1hb2E5Mmk4UnlQOVAxRDZyc1g1Zmt2aE5vNXhKQzhnX1ZFOGloQXZfY2tWcjg2YUJyX19F?oc=5",
-      "date": "2026-11-16",
-      "sources": [
-        {
-          "title": "Fortnox varslar 200 personer under miljardsatsning på AI - Sveriges Radio",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX3FtWHQySFF4cUpmMHFSdi1TOHlhWjJ0ZkJUYjJEcFM4aEk0R0xBcU5UWHFKMzBQUVA3UWh6Z2VydzZ6Y2EyTWItenluTDFtdGNkc0FmWUZ4XzdTdW1lVWdMQW1hb2E5Mmk4UnlQOVAxRDZyc1g1Zmt2aE5vNXhKQzhnX1ZFOGloQXZfY2tWcjg2YUJyX19F?oc=5",
-          "date": "2026-11-16",
-          "source": "Google News SE: varsel"
-        }
-      ],
-      "title_en": "Fortnox warns 200 people amid billion-crown AI investment"
-    },
-    {
-      "company": null,
-      "country": "Sweden",
-      "city": null,
-      "type": "layoff",
-      "jobs_affected": 200,
       "title": "200 tjänster varslas hos Fortnox - Smålandsposten",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00ZmpsMXBiU1h6RDc0d3RoZnhBWVZLSHBPdVJNSktzTjFXV2VSYlpfWGR1YVFPTGlGdndQLXctbG9NSmRkWi1mb1M0RVB6VHdfMG00d3V3MTh6bHBjUDV5TFU5MXl5NU00bXc?oc=5",
       "date": "2026-11-16",
@@ -167,49 +110,6 @@
         }
       ],
       "title_en": "200 positions warned at Fortnox"
-    },
-    {
-      "company": "Danske Bank",
-      "country": "Denmark",
-      "city": "København",
-      "type": "layoff",
-      "jobs_affected": 106,
-      "title": "Danske Bank nedlægger 106 stillinger | Nyheder",
-      "url": "https://www.dr.dk/nyheder/seneste/danske-bank-nedlaegger-106-stillinger",
-      "date": "2026-10-22",
-      "sources": [
-        {
-          "title": "Danske Bank nedlægger 106 stillinger | Nyheder",
-          "url": "https://www.dr.dk/nyheder/seneste/danske-bank-nedlaegger-106-stillinger",
-          "date": "2026-10-22",
-          "source": "GDELT: Denmark"
-        },
-        {
-          "title": "Danske Bank announces third round of layoffs this year - The Copenhagen Post",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOWJXR1F6X0twa190dHdBdnFtOG52Wkx2SHpGdlhrd1MwTk1qcGVyd1JnSE5hOWI5dzh6NWZ5M1d4Wmh2TXVqWjVpN2JrRXhDMzRBQnFRN3h0V19lR21NTmdlXzg5M1BEQVN0VjB4dFdJNEJwUlg3TTFmZHBRR05kUm9HMkNtNEZjbzFGVjlmR1JobkwyV2JMWg?oc=5",
-          "date": "2026-10-22",
-          "source": "Google News: Denmark layoffs"
-        },
-        {
-          "title": "Danske Bank to carry out third round of job cuts this year - The Local Denmark",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcXlOZlRYOVZYZnFKOWVfQlF2azdMUUROMUJLeXVWcEhsRXUzZWFvOWlOY05ScjNvbTY0X0ZBNDFKVmNDNUpHY0J5RE9OaXJOeUU0d0dzUy1RQkhyakE2cE05LXgzVXY5ZWZxQkVOd3NNdV9oMkQ2c2ZhOHJ4dGoxV2pZc1RFX2xMNUdaNWtJN0wwN2J1SHc?oc=5",
-          "date": "2026-10-22",
-          "source": "Google News: Denmark job cuts"
-        },
-        {
-          "title": "Danske Bank adjusts the organisation with role redundancies - Danske Bank",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS2lhbkhVSGJYcE02WWZrUDFsRmRvTW56amp0aHlUSDJtVFZPT0oyVnE0WHBxd3BESi1HcVNWc3hQWG9sX1NKZ19ya3pXU3E1aWlkbHExVk1kRzhYa2VnVV91ZkRFQndSdGp2QzlQbm5mNlN3OVloZlk4ZkJCTGJ4OUdNRVpFbUdRdEtWRg?oc=5",
-          "date": "2026-02-26",
-          "source": "Google News: Denmark restructuring"
-        },
-        {
-          "title": "Danske Bank reveals 500 job cuts and redundancies - FinTech Futures",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYVVId1NwT3RPVVRLaERhblhwZktJTUxCeERHU1pCTXdoMXhUUEx5NXVWRkpYNGlQdk9qc1UtT2NuRkJEUF9mb2JkVjRPZzU5Q282dkJKSmp5R05reFRqb3dTdVFPS1VRT29lT1F5WWhLcE00eFN4a2hXWXYxYm1QQ3dSaFNJeHhOb3FOVHVfQUNuN3E0LWpLTTF3S19xVTZS?oc=5",
-          "date": "2025-03-26",
-          "source": "Google News: Denmark layoffs"
-        }
-      ],
-      "title_en": "Danske Bank eliminates 106 positions"
     },
     {
       "company": null,
@@ -228,7 +128,7 @@
           "source": "Google News SE: konkurs anställda"
         }
       ],
-      "title_en": "Fasadglas in Hultsfred bankrupt – 42 employees affected"
+      "title_en": "Fasadglas in Hultsfred in bankruptcy – 42 employees affected"
     },
     {
       "company": null,
@@ -247,26 +147,26 @@
           "source": "Google News SE: uppsägningar"
         }
       ],
-      "title_en": "Mälarenergi reduces by 40 positions – without layoffs"
+      "title_en": "Mälarenergi reduces 40 positions – without layoffs"
     },
     {
       "company": null,
       "country": "Sweden",
       "city": null,
       "type": "layoff",
-      "jobs_affected": 20,
-      "title": "Lessebo bruk varslar 20 efter paus och höga elpriser - Sveriges Radio",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUWctZV9oTUdGWlFLb19XT0FKYmVPQnB2MlBIQjl0SHp1a3dkMDRtcnVoZ2h1TWdSVWxKM3RLR3M0OWhYY2ZxWS16czl5ZXo0MFA2QjloRzI4RFY0YjBfeDV3U0JHT3VNM1A2LXdCUWhLaTJBWG4yNTN4aW1EWU03RV9FaTQ0M2o0YTRmSTk4RkpVak0?oc=5",
-      "date": "2026-11-13",
+      "jobs_affected": 25,
+      "title": "Industriföretaget varslar 25 anställda: ”Nödvändigt” - Smålandsposten",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOclc1ZjNiRWZYbzVERzBXUnU0aE9oTXdRMzctM2xfOEtGSUVreTNGR1RBT3BmVWR3SHRxMDFhU29fOGNXalpIR0FzRmVUNjN4STV5X1AyUzl3cHo3bWhCVVBRSzdMRVl2NWZjYUFkS0dpaWNPbmdIV2hiTUJFZ1J3Wg?oc=5",
+      "date": "2026-11-17",
       "sources": [
         {
-          "title": "Lessebo bruk varslar 20 efter paus och höga elpriser - Sveriges Radio",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUWctZV9oTUdGWlFLb19XT0FKYmVPQnB2MlBIQjl0SHp1a3dkMDRtcnVoZ2h1TWdSVWxKM3RLR3M0OWhYY2ZxWS16czl5ZXo0MFA2QjloRzI4RFY0YjBfeDV3U0JHT3VNM1A2LXdCUWhLaTJBWG4yNTN4aW1EWU03RV9FaTQ0M2o0YTRmSTk4RkpVak0?oc=5",
-          "date": "2026-11-13",
+          "title": "Industriföretaget varslar 25 anställda: ”Nödvändigt” - Smålandsposten",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOclc1ZjNiRWZYbzVERzBXUnU0aE9oTXdRMzctM2xfOEtGSUVreTNGR1RBT3BmVWR3SHRxMDFhU29fOGNXalpIR0FzRmVUNjN4STV5X1AyUzl3cHo3bWhCVVBRSzdMRVl2NWZjYUFkS0dpaWNPbmdIV2hiTUJFZ1J3Wg?oc=5",
+          "date": "2026-11-17",
           "source": "Google News SE: varsel"
         }
       ],
-      "title_en": "Lessebo mill warns 20 after pause and high electricity prices"
+      "title_en": "Industrial company warns 25 employees: 'Necessary'"
     },
     {
       "company": "Vestas",
@@ -328,93 +228,26 @@
           "source": "Google News: Denmark restructuring"
         }
       ],
-      "title_en": "Danish footwear maker Ecco closes Portugal and Vietnam factories in restructuring"
+      "title_en": "Danish footwear maker Ecco shuts Portugal, Vietnam factories in restructuring"
     },
     {
-      "company": "Volvo Cars",
-      "country": "Sweden",
-      "city": "Göteborg",
-      "type": "layoff",
-      "jobs_affected": null,
-      "title": "Sweden's Volvo Cars Q3 revenue drops; plans job cuts - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONXo3VHpqS2x1WWQtYmdxLUp5dmI3Nmx6WmQ3RWlOTm52ZzNqYlZISDE1YjVFbmNQYVlXYWdCQlFOLW5YNU9acEFHajZyaHFZd3E5SlplSVJfS3Z5c3lOckd5NzVmUDJOeW1VTzJRYWVSMXY1NWpnMnMzMDl6cGR6Y1VKZHFtQzhwQlo4VnlVT1dSTUZnZzEyRjN2c19jbTNHWHAwVnVmRHVmNmtRcElqWGFHa1M3NDlTUHlfeVdR?oc=5",
-      "date": "2026-10-22",
-      "sources": [
-        {
-          "title": "Sweden's Volvo Cars Q3 revenue drops; plans job cuts - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONXo3VHpqS2x1WWQtYmdxLUp5dmI3Nmx6WmQ3RWlOTm52ZzNqYlZISDE1YjVFbmNQYVlXYWdCQlFOLW5YNU9acEFHajZyaHFZd3E5SlplSVJfS3Z5c3lOckd5NzVmUDJOeW1VTzJRYWVSMXY1NWpnMnMzMDl6cGR6Y1VKZHFtQzhwQlo4VnlVT1dSTUZnZzEyRjN2c19jbTNHWHAwVnVmRHVmNmtRcElqWGFHa1M3NDlTUHlfeVdR?oc=5",
-          "date": "2026-10-22",
-          "source": "Google News: Sweden job cuts"
-        },
-        {
-          "title": "Volvo Cars på ny bottennivå – inför anställningsstopp - EFN",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81Z1FhWHBPVzRnQUMxLThIXzFiS2c1WXhNUUVtand3dVVwc1pLb1c1QVBOYU1NYy1IczFsbFZUTjZudWNwUGVkOW4wT0c1NFc2WnhLZk1fdzBYVWVwMFBFWC1oTWM3QmV2QXVTRWFsdUktSnJT?oc=5",
-          "date": "2026-09-29",
-          "source": "Google News SE: anställningsstopp"
-        },
-        {
-          "title": "Volvo Cars inför anställningsstopp för tjänstemän - Göteborgs-Posten",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQkhsRVhqR3YwVUV5eEhQcE1rVmthbURtNGhtQllWbWZ0cjd4Tm5kQmNJZmxBMjJLSGo2Z0wyUUFpamxhUEptV3llaHlXT0l1Q1RfYVZOcFM2NGNLSjlrQ3kyak1ULVVydmpfaWd3OWtOdmotdDdRdG5BS2puSEw1V1J0d2swX3VoUEJZeTJYT0Z4OFZEblo3ZGEzZi1qc2pWejRqWklEVUdtWjlBaVdSeFpR?oc=5",
-          "date": "2026-09-29",
-          "source": "Google News SE: anställningsstopp"
-        },
-        {
-          "title": "Volvo Cars pressas på nyckelmarknader – inför anställningsstopp - Affärsvärlden",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZk1oSF90cnVPTkpFUmVSVkJRVkI1dTBCTWFlTUFwOWpHb3JjVU5NbXhlTDhPeWRMVGhTX0stLVdfcmdfblpEVTNsWGxOMEY5ZnhzVGo2d1B3UWhtY19xYkRZQ2huNGRRX1pZRUFleEdubk0tQ1ROQ3pweUNWc1RCdVkzVHVIRUlabkwxTF9YQ1JqLUhMdkJNdEhiaV9FWURn?oc=5",
-          "date": "2026-09-29",
-          "source": "Google News SE: anställningsstopp"
-        },
-        {
-          "title": "Volvo Cars inför globalt anställningsstopp för tjänstemän - Ny Teknik",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMnhoTmRRZzhqUG5hdmFTeHhScGhXNklGZWp4OWtlQnh1RGQwWFZraEE5Y1NxSjU1aHBjVS0tN2hjdXlpSnJRNGw3eEVOaVZCV1hpV0FiTkJPd3FpM0dwRmlOVTBtZWpuTTRoLW9VNlRZdlFhelFqR0VMSzJZa0t6X2lLMGR2WkowZDIyN2c3R1lNZUlDUlVqbXdRaVBuNnNIbE9CdHFR?oc=5",
-          "date": "2026-09-29",
-          "source": "Google News SE: anställningsstopp"
-        },
-        {
-          "title": "Volvo Cars inför globalt anställningsstopp - DI",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyOU9NaXdfaW5HZzkxS0tmTEswVElCYWdoSkd6Sk1FOW4xaFpqX1FWZDJoUGQydUowSHF4OUM5akdlQjdwM2Z1akhVNlhaLXR4SnFJeEpUZUJiWkJRTWtGSVhURFdhMndrMDV2b3hEODZVUEhvaHlmTQ?oc=5",
-          "date": "2026-09-29",
-          "source": "Google News SE: anställningsstopp"
-        }
-      ],
-      "title_en": "Sweden's Volvo Cars Q3 revenue drops; plans job cuts"
-    },
-    {
-      "company": "Northvolt",
-      "country": "Sweden",
+      "company": "Danske Bank",
+      "country": "Denmark",
       "city": null,
       "type": "layoff",
       "jobs_affected": null,
-      "title": "Vad har nye ägaren Lyten som inte Northvolt hade?",
-      "url": "https://www.svt.se/nyheter/ekonomi/vad-har-nye-agaren-lyten-som-inte-northvolt-hade",
-      "date": "2026-10-18",
+      "title": "Danske Bank to carry out third round of job cuts this year - The Local Denmark",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcXlOZlRYOVZYZnFKOWVfQlF2azdMUUROMUJLeXVWcEhsRXUzZWFvOWlOY05ScjNvbTY0X0ZBNDFKVmNDNUpHY0J5RE9OaXJOeUU0d0dzUy1RQkhyakE2cE05LXgzVXY5ZWZxQkVOd3NNdV9oMkQ2c2ZhOHJ4dGoxV2pZc1RFX2xMNUdaNWtJN0wwN2J1SHc?oc=5",
+      "date": "2026-10-22",
       "sources": [
         {
-          "title": "Vad har nye ägaren Lyten som inte Northvolt hade?",
-          "url": "https://www.svt.se/nyheter/ekonomi/vad-har-nye-agaren-lyten-som-inte-northvolt-hade",
-          "date": "2026-10-18",
-          "source": "SVT Nyheter – Ekonomi"
-        },
-        {
-          "title": "Northvolt går i konkurs - Kollega",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0M29Yb3ROTEpRUFRUOHRnSnRxdEtCOEtmdHYwQzQwTVhCZ29JaElXaHI5RENTdWhHVTI1c18yc3REWGZJR3lORU9ENjBwVi1wNEtTaFRHU3o4T0h5OXc?oc=5",
-          "date": "2025-03-12",
-          "source": "Google News SE: konkurs anställda"
-        },
-        {
-          "title": "After Northvolt layoffs, is Sweden's green tech in trouble? - Marketplace.org",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbldlaWx6ODZqVVZBaUdlcy1WbHlURG1pZHZSLWdWSC01V09wQWxUcG9kVF9CUHZOV0ZYS2MtLW1VZzg4cVV1RGxGSjl0VFFSVEw4eHVoeGFKUjc2eUdEMHZPMUhDTU02MkdtSHdTMmhZNVA3anI3Sk00am5Ocm1YU1Vlcw?oc=5",
-          "date": "2024-12-16",
-          "source": "Google News: Sweden layoffs"
-        },
-        {
-          "title": "Northvolt announces 1,600 layoffs in Sweden, insists Quebec EV battery plant won't be affected - CBC",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxVU5vRFI0SlprTnpkNWp6QUhWWkpBS1ZnQ1l4WkRUV3NXVE9pZGF5NGV1cW1NbHpEd1RuRmRJT1NSSTJFRFlCNWNQVW1wUEtGZmxCVU1pLV9fTk1SdUNGNzNTVjZrVG5sYWs3b1dIN0wtRHYwSkpB?oc=5",
-          "date": "2024-09-23",
-          "source": "Google News: Sweden layoffs"
+          "title": "Danske Bank to carry out third round of job cuts this year - The Local Denmark",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcXlOZlRYOVZYZnFKOWVfQlF2azdMUUROMUJLeXVWcEhsRXUzZWFvOWlOY05ScjNvbTY0X0ZBNDFKVmNDNUpHY0J5RE9OaXJOeUU0d0dzUy1RQkhyakE2cE05LXgzVXY5ZWZxQkVOd3NNdV9oMkQ2c2ZhOHJ4dGoxV2pZc1RFX2xMNUdaNWtJN0wwN2J1SHc?oc=5",
+          "date": "2026-10-22",
+          "source": "Google News: Denmark job cuts"
         }
       ],
-      "title_en": "What does new owner Lyten have that Northvolt didn't?"
+      "title_en": "Danske Bank to carry out third round of job cuts this year"
     }
   ],
   "demand": [
@@ -422,37 +255,37 @@
       "country": "Sweden",
       "role": "Data/IT",
       "vacancies": 51,
-      "share": 33
-    },
-    {
-      "country": "Sweden",
-      "role": "Pedagogik",
-      "vacancies": 20,
-      "share": 13
+      "share": 36
     },
     {
       "country": "Sweden",
       "role": "Yrken med teknisk inriktning",
-      "vacancies": 18,
+      "vacancies": 17,
       "share": 12
     },
     {
       "country": "Sweden",
-      "role": "Administration, ekonomi, juridik",
-      "vacancies": 17,
+      "role": "Pedagogik",
+      "vacancies": 16,
       "share": 11
     },
     {
       "country": "Sweden",
       "role": "Hälso- och sjukvård",
       "vacancies": 16,
-      "share": 10
+      "share": 11
     },
     {
       "country": "Sweden",
-      "role": "Chefer och verksamhetsledare",
-      "vacancies": 10,
-      "share": 6
+      "role": "Administration, ekonomi, juridik",
+      "vacancies": 15,
+      "share": 11
+    },
+    {
+      "country": "Sweden",
+      "role": "Försäljning, inköp, marknadsföring",
+      "vacancies": 12,
+      "share": 9
     },
     {
       "country": "Denmark",
@@ -468,27 +301,27 @@
     },
     {
       "country": "Denmark",
+      "role": "Machine Learning",
+      "vacancies": 14,
+      "share": 12
+    },
+    {
+      "country": "Denmark",
+      "role": "Nurse",
+      "vacancies": 14,
+      "share": 12
+    },
+    {
+      "country": "Denmark",
       "role": "Electrician",
       "vacancies": 14,
       "share": 12
     },
     {
       "country": "Denmark",
-      "role": "Machine Learning",
-      "vacancies": 12,
-      "share": 10
-    },
-    {
-      "country": "Denmark",
-      "role": "Nurse",
-      "vacancies": 11,
-      "share": 10
-    },
-    {
-      "country": "Denmark",
-      "role": "HR analytics",
-      "vacancies": 11,
-      "share": 10
+      "role": "Data Scientist",
+      "vacancies": 9,
+      "share": 8
     }
   ],
   "shortages": [],
