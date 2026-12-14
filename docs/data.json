@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T17:44:56+00:00",
-  "period": "Nov 08 – Dec 07, 2026",
-  "summary": "IKEA Sweden cutting 600 jobs signals major retail restructuring; jobseekers in logistics/e-commerce should upskill rapidly.",
+  "generated_at": "2026-12-14T23:43:15+00:00",
+  "period": "Nov 15 – Dec 14, 2026",
+  "summary": "Spotify cutting 400 Swedish jobs with potential 2027 cuts signals tech sector contraction beyond AI trends.",
   "insights": [
-    "IKEA Sweden cutting 600 jobs signals major retail restructuring; jobseekers in logistics/e-commerce should upskill rapidly.",
-    "Multiple construction/manufacturing bankruptcies (360+ jobs) indicate sector stress; prioritize stable employers or retraining.",
-    "Novo Nordisk and Vestas layoffs show competitive pharma/renewables pressure; Denmark facing dual headwinds.",
-    "Mälarenergi reducing 40 roles without cuts suggests attrition/reorganization—monitor for similar announcements."
+    "Spotify cutting 400 Swedish jobs with potential 2027 cuts signals tech sector contraction beyond AI trends.",
+    "Construction sector distress: three Swedish firms bankrupt affecting 66+ workers in short timeframe.",
+    "SAP's 10,000 global layoffs and Novo Nordisk Danish cuts indicate pharma/software restructuring pressure.",
+    "Volvo halting new layoffs but eliminating consultant roles suggests workforce optimization, not expansion."
   ],
   "countries": [
     {
@@ -14,156 +14,64 @@
       "code": "SE",
       "layoff_level": "high",
       "layoff_score": 1.0,
-      "events": 8,
+      "events": 9,
       "vacancies": 153,
       "vacancies_url": "https://arbetsformedlingen.se/platsbanken/annonser?q=Data%2FIT",
-      "headline": "Varsel på IKEA: Över 600 jobb bort i Sverige - Ehandel.se",
-      "headline_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wakVHSUE3MGk0aWhEVGZtMzBVb25wcjhJOHF4UWN2S0xxc0lueWRoTU1DMHZtXzJhRG10ck9TaTRmNVR1cnh1dGJjckI3MS1vaDJMb1ZJaVlYU082NU54bTRhLVdzRURBY2c3YmNR?oc=5",
-      "summary": "Major layoffs at IKEA (600) plus multiple bankruptcies in construction, manufacturing, and specialized trades (1,143 jobs total); sector-wide distress signals."
+      "headline": "AI-uppsägningar 2026 hittills: 121 401 tjänster i USA och vilka som drabbats - Invezz",
+      "headline_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS3NzWVA4bFpVeWdiMXdrZmdtVU5PcVBXZHZCd1JHWkY4c0c0RjA3V3NMMGFjaThlZ1Flc1FncHMxaklZMWVmX3JYUmZBZmc4eHVSMTN5ckVXN3M4M2lKOHR0eEJPZy1fSTlQQzYxR3EzTUdTQXpOeUxNOVlyd1EyV1RpMUg4N1R0djY0OXUxMk9WZGI1N0NQeDNiaUp0am5wRUh3cl9QNEZ1WTkzTzdZbm5RMXhtbVdX?oc=5",
+      "summary": "Major tech (Spotify, SAP) and construction bankruptcies alongside stable positions at Volvo and IKEA partial reversal."
     },
     {
       "name": "Denmark",
       "code": "DK",
       "layoff_level": "moderate",
-      "layoff_score": 0.25,
+      "layoff_score": 0.22,
       "events": 2,
-      "vacancies": 46,
-      "vacancies_url": "https://www.jobindex.dk/jobsoegning?q=Data+Scientist",
-      "headline": "Novo Nordisk Announces Fresh Job Cuts in Denmark Amid Intensifying GLP-1 Competition. How to Play NVO Stock Here. - Barchart.com",
-      "headline_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTm5IVm81dzZ5SDA5dl9LNGpGWFdmX0ZMYXBVZDZTWXdCb09RTThfbUl1NDJXVVIyeEhIN3FyLUJxRkVXSUlESzlzYXhVNURYM0lYNU9xQ09qY3lPZzRybGhNcFZKMHVxR0MwNVFkMklzd0ZRZlVGMGhyUkZ5QlZTU0h1eGE1YVQ4c3hIQnFGM2hPUHNrTUxBVE5kaU1sSUhQdFRYMV9Ia2dKd09DMHZfMldJdy1TLTlKU0ZuUVZwZkhGYW5xMU9iSEppR2RrY2RBdU9wQkxCejZWSWdOb2doQzVrWTFzS0I4ektJ?oc=5",
-      "summary": "Novo Nordisk and Vestas both cutting roles amid GLP-1 competition and market consolidation; pharma and renewables under pressure."
+      "vacancies": 127,
+      "vacancies_url": "https://www.jobindex.dk/jobsoegning?q=AI",
+      "headline": "Novo Nordisk Announces Fresh Job Cuts in Denmark Amid Intensifying GLP-1 Competition. How to Play NVO Stock Here. - Yahoo Finance",
+      "headline_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcU5vNjJEdktRSE4yY2s2OEVmeDdMQ1ZEdllBaTZHX3dUVkNXc0NxSVFkbV94UHpZckFleTRpVDh5TE1pOFY1bHZkT3M1Ti13b3FQb3dXUlA5YnJtMF8tSTQzb0s4X1d0czZWUUkzakJ6REMwZTdTOHlhRTBZcTBDejdPWV8?oc=5",
+      "summary": "Novo Nordisk and Vestas (180 office cuts) facing competition-driven restructuring in pharma and renewables."
     }
   ],
   "events": [
     {
-      "company": "IKEA",
-      "country": "Sweden",
-      "city": "Uppsala",
-      "type": "layoff",
-      "jobs_affected": 600,
-      "title": "Varsel på IKEA: Över 600 jobb bort i Sverige - Ehandel.se",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wakVHSUE3MGk0aWhEVGZtMzBVb25wcjhJOHF4UWN2S0xxc0lueWRoTU1DMHZtXzJhRG10ck9TaTRmNVR1cnh1dGJjckI3MS1vaDJMb1ZJaVlYU082NU54bTRhLVdzRURBY2c3YmNR?oc=5",
-      "date": "2026-11-27",
-      "sources": [
-        {
-          "title": "Vändningen efter IKEA:s varsel – nästan 200 fick behålla jobbet - Ehandel.se",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ1kwNVdwVWhHUkxqSXJvVVc0UjBlRjBQeHptXzJFREl0UzZUeGRkcjJsRFJmWGZTNjMwNTk0aUhMaDF4TjdlTGx2OGxnNGR5ZkU1WEk0VTR5SzF5RnhRVks1MnZQMmZRdnBQVWs1RnVvbllLazItMlVGRzRsZGJmVkNmMDZ3eldxbnJR?oc=5",
-          "date": "2026-11-27",
-          "source": "Google News SE: varsel"
-        },
-        {
-          "title": "Ikea-varsel skakar Älmhult: ”Påverkar näringslivet i stort” - Smålänningen",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVlNTGFscUU0MG5mLXZfalB1dUZOemJ2LXp3TnNpbVcyNkhuUzhjUEhBbTNYcFh4a25aUzd3ZEpFTm83akpMSDA5VUpITWZPaUZvdkRTaWxueHRhSUZLR3dycHQxcFVJMFFDVzdZY0pfY0JGcDc0aFN6eHMtX2laelZDRlFIaTh5LTVVbnZPVHZsc0g4VG5fag?oc=5",
-          "date": "2026-10-08",
-          "source": "Google News SE: varsel"
-        },
-        {
-          "title": "Varsel på Ikea i Älmhult och Uppsala - TV4 Nyheterna",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc18xTUxrbDNKQTRJRGZMOW5tNTU1MkVUNG9aMjlQdTJoYktoNlk4UEc4bUllRGhwcFZjMFRJQXdRdFFmTFBhMnVsYXFwSXFuRU1PUkozSy01YWlfY2haQTN4Rm9PZ0lnUHlaaFJ3OHdxMmhyV2gzblBxRXFsakxENzdTTTBOZlNNaFVoeVFITzI2VktIYk8taEFB?oc=5",
-          "date": "2026-10-07",
-          "source": "Google News SE: varsel"
-        },
-        {
-          "title": "Varsel på Ikea i Älmhult och Uppsala - Aftonbladet",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd3NrMmlYNmlWRjIwSHpnZ0drTkh3Q0FMNWpoQUZfMlBzWXRoTG9MN0xmdHZ6MDdQa3dLbF8tcmgwZWJMelk0UzdMWnVjTHZTdlhRMjJQZnNXcmNIRTI5LWxtenNyZ1BiTFV2LWlZV0JTcHcyTjctVG5kQmxiNjlMcVVhMmJLemF6QXIw?oc=5",
-          "date": "2026-10-07",
-          "source": "Google News SE: varsel"
-        },
-        {
-          "title": "Varsel på Ikea i Älmhult och Uppsala - Sydsvenskan",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oQVM3ZmdFRnJsS19CeWVtRGhCY3h4bnNaaHVhMWsydmNJaFRxdFlJTXRtU1dBdlE0LVNHT0h3Nm81LTlQSTBEaDhDWVFYRlk2MHZ3N1NnYmNBM21VbGFSSkl5eWdFVlpvbExtMnJNNUphTGkxSFFjYTlwZw?oc=5",
-          "date": "2026-10-07",
-          "source": "Google News SE: varsel"
-        },
-        {
-          "title": "Facket kritiserar Ikea efter varsel – anställda i Älmhult tvingas sluta - Svenska Epoch Times",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51eDNneDFvTWhtSnNYeUZvS0dlYjVTNk1KMkluSWFoSWN5WDNPREtFTDZnNi1ZT3ZWdURfUzBMUnVscW1aMWlPTDFwendfRzhJTDlsd3lIMnVCRnhJME9hRnYwY2NuYVBuVFBtcGln?oc=5",
-          "date": "2026-10-07",
-          "source": "Google News SE: varsel"
-        },
-        {
-          "title": "Nya varsel på Ikea – 75 anställda kan mista jobbet - Market.se",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV3ltWElaNkJPYk5IQThuUFV5Ym1VNkZrN0dBdmVBWjdnNWphVjEzMW5kSnp5Rm9PU01scW12SkV6Q2J0SmFWTmVEZTI4MGdlSnZKeEdwbzE0RnRmaTZiemZwU29hR0ZzVnBNUU14a3BQZjRkMFNEWFZEUHEwcGZ4eXlhRlpBQTdfM2NoNVQ4TVJBQ3V1VThQY05nMXkxWV84TGVVSg?oc=5",
-          "date": "2026-10-07",
-          "source": "Google News SE: varsel"
-        },
-        {
-          "title": "Nya Ikea-varsel – 75 riskerar uppsägning - Dagens Handel",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPXzhEdFE1cGRDMG5Xd255OFE5Q0ZsY055dTVuOTFnN3N5bmVXS0ZJV3J3NEdFdmU4cHhFQzRILU05Z1p3UHdHU0VKRTVKX1h1OE13UFZDRG0xS3dIZEJaUVphaGxNb0xEXzkxaDZoMEs3MUtFRElndHl3QUYyV3FiNFpLYnlic1QycXVqVEdfNA?oc=5",
-          "date": "2026-10-07",
-          "source": "Google News SE: varsel"
-        },
-        {
-          "title": "Varsel på Ikea - Placera.se",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TeGh5RE8yUzAtd2NVZ0QxUVJVVFRfMTlaV3BqYThGcktUWWR4eEduT1U1LUFyZ3NLVVF6V0wzQ3ZyV3JET2ZacF9mM2JHR1Y1dE56ZTVEclNpTmdTVTBRc2dMWVhZS1U?oc=5",
-          "date": "2026-10-07",
-          "source": "Google News SE: varsel"
-        },
-        {
-          "title": "Omorganisation på Ikea hotar tiotals jobb i Älmhult och Uppsala - Börskollen",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1g0ZG5tYzFqN3ZsTVQ5TEFkM1NvWnF0b1JWUWdPbElhb0dvQXdsbkxSRXhwbFVLSWVKSTloMGJiSHlGMHgtTHNuMFFtd3F5RDk5bUtSWDhGTGdQSU50SmxScmQ5bWh1dVE3TWNzcmd0NThMT3hzR1ZIeXFfczVXR19pNzBHRmVTNXgxeDlTczNrdzdEdmRYMXF5ZmFkZDZSN0E?oc=5",
-          "date": "2026-10-07",
-          "source": "Google News SE: omorganisation jobb"
-        }
-      ],
-      "title_en": "IKEA warning: Over 600 jobs cut in Sweden"
-    },
-    {
       "company": null,
       "country": "Sweden",
       "city": null,
       "type": "layoff",
-      "jobs_affected": 360,
-      "title": "Norses brittiska bolag i konkurs – 360 anställda drabbas - travelnews-se",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdEdfY0NpTmFJM2dkTExqeWItdWRheFNKQUZZZkNVc1d0T3NPREJOSjBvanIxcWhnMVNEUFY3cVJwdnhVRThjekVueWJPa3NabXRwNWpsbHppM0Z0QU1GUWVsVFVVN21UQmZla1VZUUhnSjJ1R1NnUHJQaGxfZEJFeFdCTlJtdw?oc=5",
-      "date": "2026-12-04",
+      "jobs_affected": 401,
+      "title": "AI-uppsägningar 2026 hittills: 121 401 tjänster i USA och vilka som drabbats - Invezz",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS3NzWVA4bFpVeWdiMXdrZmdtVU5PcVBXZHZCd1JHWkY4c0c0RjA3V3NMMGFjaThlZ1Flc1FncHMxaklZMWVmX3JYUmZBZmc4eHVSMTN5ckVXN3M4M2lKOHR0eEJPZy1fSTlQQzYxR3EzTUdTQXpOeUxNOVlyd1EyV1RpMUg4N1R0djY0OXUxMk9WZGI1N0NQeDNiaUp0am5wRUh3cl9QNEZ1WTkzTzdZbm5RMXhtbVdX?oc=5",
+      "date": "2026-11-12",
       "sources": [
         {
-          "title": "Norses brittiska bolag i konkurs – 360 anställda drabbas - travelnews-se",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdEdfY0NpTmFJM2dkTExqeWItdWRheFNKQUZZZkNVc1d0T3NPREJOSjBvanIxcWhnMVNEUFY3cVJwdnhVRThjekVueWJPa3NabXRwNWpsbHppM0Z0QU1GUWVsVFVVN21UQmZla1VZUUhnSjJ1R1NnUHJQaGxfZEJFeFdCTlJtdw?oc=5",
-          "date": "2026-12-04",
-          "source": "Google News SE: konkurs anställda"
-        }
-      ],
-      "title_en": "Norse's British company in bankruptcy – 360 employees affected"
-    },
-    {
-      "company": null,
-      "country": "Sweden",
-      "city": null,
-      "type": "layoff",
-      "jobs_affected": 42,
-      "title": "Fasadglas i Hultsfred i konkurs – 42 anställda berörs - Sveriges Radio",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzdPTUFYd2ExQ01ybUwyVW1QTzdxWHR1c0tzdnRUMllaUUJ6aXhlLW0tdVcxWW9KdEFzTjkxVGZxdUt1LUQ1ZVNsUmEtdE43NFYwV2trWk9xNDFxaWpDbV9jQU1KcEV2Q0VoTnhsN1BVY0M1Rnl4NlN6dmRKZGlqUXMzLVo3eGp2TjFVSWE3U2lKQQ?oc=5",
-      "date": "2026-11-06",
-      "sources": [
-        {
-          "title": "Fasadglas i Hultsfred i konkurs – 42 anställda berörs - Sveriges Radio",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzdPTUFYd2ExQ01ybUwyVW1QTzdxWHR1c0tzdnRUMllaUUJ6aXhlLW0tdVcxWW9KdEFzTjkxVGZxdUt1LUQ1ZVNsUmEtdE43NFYwV2trWk9xNDFxaWpDbV9jQU1KcEV2Q0VoTnhsN1BVY0M1Rnl4NlN6dmRKZGlqUXMzLVo3eGp2TjFVSWE3U2lKQQ?oc=5",
-          "date": "2026-11-06",
-          "source": "Google News SE: konkurs anställda"
-        }
-      ],
-      "title_en": "Facade glass company in Hultsfred bankrupt – 42 employees impacted"
-    },
-    {
-      "company": null,
-      "country": "Sweden",
-      "city": null,
-      "type": "layoff",
-      "jobs_affected": 40,
-      "title": "Mälarenergi minskar med 40 tjänster – utan uppsägningar - SVT Nyheter",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTkRVcm5Rb1NCb2RYV3JWT3JrS2UwbjhGQ2ViekRLMnpaVWlLTkN0S0tUbUNtWVF5WnoyV0N2SDdsalFPOE5icVlJc3ltSHNZcWt1QTRXVWE1bmF2Zm05Rm1ZeUx4VV9uQm9KOTQwTS1YMzZyMnFuZ0R6N3g0aV94OTh6alRaMWxiNnp2ZGpOYVR5MWxtekk0bTR2WTFrQ1Fi?oc=5",
-      "date": "2026-11-04",
-      "sources": [
-        {
-          "title": "Mälarenergi minskar med 40 tjänster – utan uppsägningar - SVT Nyheter",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTkRVcm5Rb1NCb2RYV3JWT3JrS2UwbjhGQ2ViekRLMnpaVWlLTkN0S0tUbUNtWVF5WnoyV0N2SDdsalFPOE5icVlJc3ltSHNZcWt1QTRXVWE1bmF2Zm05Rm1ZeUx4VV9uQm9KOTQwTS1YMzZyMnFuZ0R6N3g0aV94OTh6alRaMWxiNnp2ZGpOYVR5MWxtekk0bTR2WTFrQ1Fi?oc=5",
-          "date": "2026-11-04",
+          "title": "AI-uppsägningar 2026 hittills: 121 401 tjänster i USA och vilka som drabbats - Invezz",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS3NzWVA4bFpVeWdiMXdrZmdtVU5PcVBXZHZCd1JHWkY4c0c0RjA3V3NMMGFjaThlZ1Flc1FncHMxaklZMWVmX3JYUmZBZmc4eHVSMTN5ckVXN3M4M2lKOHR0eEJPZy1fSTlQQzYxR3EzTUdTQXpOeUxNOVlyd1EyV1RpMUg4N1R0djY0OXUxMk9WZGI1N0NQeDNiaUp0am5wRUh3cl9QNEZ1WTkzTzdZbm5RMXhtbVdX?oc=5",
+          "date": "2026-11-12",
           "source": "Google News SE: uppsägningar"
         }
       ],
-      "title_en": "Mälarenergi reducing 40 positions – no layoffs"
+      "title_en": "AI layoffs 2026 so far: 121,401 jobs in USA and who is affected"
+    },
+    {
+      "company": "Spotify",
+      "country": "Sweden",
+      "city": null,
+      "type": "layoff",
+      "jobs_affected": 400,
+      "title": "Spotify to lay off 400 employees and more cuts may be coming in 2027 - The Local Sweden",
+      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQaGZRc0tYcVVOOXVZT2hkY0JJTkpsc0tVMTRnb01EdV82QW41Q05MdGRaRGdleUxsTkY0dFpmVld1cFBscVU4bzZFNTk4RlpHT0l6bGd1akNyUVZ6cDE0ZUtEMzcyQmhhN2NKaTYyYWpydnhRNS1TWENwMzFWa3RPMGlqYkFiblR6UDA2TGNlUjc0aHp6TXZmSGx0SnVEZlc4Z1IwX1ZCeTlTVjgwcC03SlVBNnVvNWViakZpZmsyOGlaTUk3dDNpQ28tcWdWYlNiWWFPX20zZ053TldETGVBZHhvTVJIVHFtQUxXREQ4VDExeWNqaE9TMV9Mazk1dTFrOXFMaDFqajNkYmpOX0hZNDJ1czBZVzZxbXZUdzJHM25xckxjX3RkS0lJdWtGVGtNZEJvcXJDUXBkZmNsNXRHcTdhcmVGdlc4NmpDYlF3enZXcy1Ka0tEUjVkN1h3R3VFczE1RE9RSVQ0emRRT3pxNE9LVG5zdzQ1NkJCY0NDbnJxZTR3dnJXbF9DUWs1dkVvLTZDa05mLU9wNk9uQ3kxeEJ5NV9oSkNxcVlTalpPY1EyNUZz?oc=5",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "title": "Spotify to lay off 400 employees and more cuts may be coming in 2027 - The Local Sweden",
+          "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQaGZRc0tYcVVOOXVZT2hkY0JJTkpsc0tVMTRnb01EdV82QW41Q05MdGRaRGdleUxsTkY0dFpmVld1cFBscVU4bzZFNTk4RlpHT0l6bGd1akNyUVZ6cDE0ZUtEMzcyQmhhN2NKaTYyYWpydnhRNS1TWENwMzFWa3RPMGlqYkFiblR6UDA2TGNlUjc0aHp6TXZmSGx0SnVEZlc4Z1IwX1ZCeTlTVjgwcC03SlVBNnVvNWViakZpZmsyOGlaTUk3dDNpQ28tcWdWYlNiWWFPX20zZ053TldETGVBZHhvTVJIVHFtQUxXREQ4VDExeWNqaE9TMV9Mazk1dTFrOXFMaDFqajNkYmpOX0hZNDJ1czBZVzZxbXZUdzJHM25xckxjX3RkS0lJdWtGVGtNZEJvcXJDUXBkZmNsNXRHcTdhcmVGdlc4NmpDYlF3enZXcy1Ka0tEUjVkN1h3R3VFczE1RE9RSVQ0emRRT3pxNE9LVG5zdzQ1NkJCY0NDbnJxZTR3dnJXbF9DUWs1dkVvLTZDa05mLU9wNk9uQ3kxeEJ5NV9oSkNxcVlTalpPY1EyNUZz?oc=5",
+          "date": "2026-12-09",
+          "source": "Google News: Sweden layoffs"
+        }
+      ],
+      "title_en": "Spotify to lay off 400 employees and more cuts may be coming in 2027"
     },
     {
       "company": null,
@@ -182,7 +90,7 @@
           "source": "Google News SE: konkurs anställda"
         }
       ],
-      "title_en": "Construction company bankrupt – 35 employees affected"
+      "title_en": "Construction company in bankruptcy – 35 employees affected"
     },
     {
       "company": null,
@@ -220,7 +128,111 @@
           "source": "Google News SE: konkurs anställda"
         }
       ],
-      "title_en": "Construction company bankrupt: 'Had up to 11 employees'"
+      "title_en": "Construction company in bankruptcy: 'Had up to 11 employees'"
+    },
+    {
+      "company": "Volvo Cars",
+      "country": "Sweden",
+      "city": "Göteborg",
+      "type": "layoff",
+      "jobs_affected": null,
+      "title": "Börsen idag: BTS rusade 15 procent på AI-besked – inga nya varsel på Volvo Cars - Finanstid",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Oa3RDVkYtMjlYbk5qRmtUNlJ6eXNDUm9CaEQ0eHFNdmhTMWxhTDI0SFFaR2lnTDZERDJxeTBJaXRPRE5PRkFuZmoyTlZCcldHQWRPTHpsT2R0NW81Rmc?oc=5",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "title": "Börsen idag: BTS rusade 15 procent på AI-besked – inga nya varsel på Volvo Cars - Finanstid",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Oa3RDVkYtMjlYbk5qRmtUNlJ6eXNDUm9CaEQ0eHFNdmhTMWxhTDI0SFFaR2lnTDZERDJxeTBJaXRPRE5PRkFuZmoyTlZCcldHQWRPTHpsT2R0NW81Rmc?oc=5",
+          "date": "2026-12-14",
+          "source": "Google News SE: varsel"
+        },
+        {
+          "title": "Volvo Cars om mötet: Inga nya varsel - Västerbottens-Kuriren",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEeHd2TXpwSWJpQnBNSkEtbHM5YTJnSXZkck0weXhXZW5ZSWFjU0pkMFpqbUQ5MlY0U2hkVHdpbUpCQXlQb2YwWTJNZ3FkOTJ6VWRDT0tCR0JzcnJ4ektLWUlLUExvdWFTWi1oZ1VSX0hjcW1zeV9BNTF3?oc=5",
+          "date": "2026-12-14",
+          "source": "Google News SE: varsel"
+        },
+        {
+          "title": "Inga nya varsel efter uppmärksammat möte hos Volvo Cars - Metal Supply",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXc5dTNkMWE5RnpaVzg5NUUyeExWaFNTUHlUR3NGTGVuTFlHSnlDZ2RwNkJkQ1VCT0VTR0xsemk0V1Vva2lkVGZJVUpVTHJXbWVsWUJNdlhOS3FRMFZrVnNjbklmcGF1R2JYaFNYUVNHRFBhelNpTWlhbkNad1NuQXdWZXB0cHBON1N3Vk91aHRGZmlDYTlTQzBjcHlIOEtXZklzVFhIRQ?oc=5",
+          "date": "2026-12-14",
+          "source": "Google News SE: varsel"
+        },
+        {
+          "title": "Volvo Cars: Inget nytt varsel på måndagsmötet - EFN",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrMXZ1SUlUN2NfWm1XT1RLM0lHTkhrakdMV3cxZkRsSXBPcmZuUW9HbVFCeHVkX1F1U3I0UWhqTnNqTnhiZmk4MS1WYmJkWmJRTS12LW9aWnRzbU5hVVI2cFRPV3J4TEJSc1RR?oc=5",
+          "date": "2026-12-14",
+          "source": "Google News SE: varsel"
+        },
+        {
+          "title": "”Inget nytt” från Volvo Cars under ödesmötet",
+          "url": "https://www.dn.se/ekonomi/inget-nytt-fran-volvo-cars-under-odesmotet/",
+          "date": "2026-12-14",
+          "source": "Dagens Nyheter – Ekonomi"
+        },
+        {
+          "title": "Efter krismötet hos Volvo Cars: Inga nya varsel bland de anställda - Elbilen",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQelhia0JnaGdKVlo3cnU3eXZwRTNpcFdxSWduNkZlRGRjZ24zT2Y0V0VucjV0Uk9Ra2dKU1lqcWJPd1BjWUdrdmpyLXZQdHlRb3NlOGljY1JnLWg0RnU5cDhTVHItaThnTDNzTVlHTjh2Q25DWG1HamZiYmMtNWE4X25JUkJxeGRvTHBOUXRKR3F1Ym45TFJVVQ?oc=5",
+          "date": "2026-12-14",
+          "source": "Google News SE: varsel"
+        },
+        {
+          "title": "Inga nya varsel på Volvo Cars - tv4.se - TV4 Nyheterna",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbTRPRS1qdnJSa1lTbzdvSWl1UURvWGducDhPTTVGSEdxV0pmUm9Yd2Q3NjRnMVNWQnhIbktzQk1GQUZBZXJ0bGtlRmFvOGZVRURWQjZ4ZnVHQjZXMGRpNTBzWWltY01iNXM4RHByWm8xNWl3Tkt2MlNZTENRSmcxMk9JX2lhZw?oc=5",
+          "date": "2026-12-14",
+          "source": "Google News SE: varsel"
+        },
+        {
+          "title": "Volvo Cars om mötet: Inget nytt varsel - Sveriges Radio",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xWUpIeXBtMjlQLW45ZXMxYlhZRk4tVlNULWFlX3lvOVBlRmY3WEV0ZTVYTXdNajc0X0lRdUF1QTFvU1JKRW5qVG9sNmVrUHVMeDctUG5vY09uSUNNTGJkM09zSDZxQ1hKREFBRHo0QjMwNVRZZmxPb2tsOTlyNzQ?oc=5",
+          "date": "2026-12-14",
+          "source": "Google News SE: varsel"
+        },
+        {
+          "title": "Volvo Cars: Inga nya varsel efter krismejlet - https://morgonbladet.se/",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUTFlYlNleHhXd1ZWUmRYYkdhZkxjVkhTRHk3eEVhOEowdWphMUNGeWc1Wklqek9fRUZuWkNlM0pLX2ZNYXdkUXpsVzNfbFBnLUpZR2VBbHF2NEkwWlhvdXU0LXRDQzNyVXZtRmNMcHhWSXI3VTFvVXhRaFdPakZBVA?oc=5",
+          "date": "2026-12-14",
+          "source": "Google News SE: varsel"
+        },
+        {
+          "title": "Volvo Cars presschef bekräftar: Inga nya varsel - Omni – Alla nyheter. Alla perspektiv.",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa21rSzRTWkZvSjhTUFFpUk16Vnk5TnAxM1VLZ3ppb1pDS3l2TGZLNERXemNoMmZTZzhEV2Q0RFJiSy03bm92TnFRdzhDRTBWczlEUzZsMTExX0RRektmeFhFM3JUekVKN0M3N0xCRF96Q256YjYxdFRhNVdKZVlxTks3LUM?oc=5",
+          "date": "2026-12-14",
+          "source": "Google News SE: varsel"
+        }
+      ],
+      "title_en": "Stock today: BTS soared 15 percent on AI announcement – no new layoffs at Volvo Cars"
+    },
+    {
+      "company": "Volvo",
+      "country": "Sweden",
+      "city": "Göteborg",
+      "type": "layoff",
+      "jobs_affected": null,
+      "title": "Inga nya varsel hos Volvo. Men antalet konsulter behöver bli noll. - Feber",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zV2hDWWpnaEJXajBZQ3dQNFBFVFRLeDgtd21vQWtOejJOZ0tvQ1pzUDR1S3BqeDVpeC00ZjBycGxld2pFQWoyR0ZIXzJjaXVWWEJxeEliRWdTWUFDU04zRWdaQWg?oc=5",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "title": "Inga nya varsel hos Volvo. Men antalet konsulter behöver bli noll. - Feber",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zV2hDWWpnaEJXajBZQ3dQNFBFVFRLeDgtd21vQWtOejJOZ0tvQ1pzUDR1S3BqeDVpeC00ZjBycGxld2pFQWoyR0ZIXzJjaXVWWEJxeEliRWdTWUFDU04zRWdaQWg?oc=5",
+          "date": "2026-12-14",
+          "source": "Google News SE: varsel"
+        },
+        {
+          "title": "13:46 Volvo om krismötet: Inget varsel - TextTV.nu",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pUUloRUs0RkZyb2Via3JHTFNBMENxOE5uMGYtcnNsR04xdmloVExvY2FOeG9qbGM3cnE1V0tRMjU4SnlXNzlocll0NndDdXFmRVNhMGl1Ti1UZFdzQkpOZEhaaWQyWERyZnJfMmc5Zw?oc=5",
+          "date": "2026-12-14",
+          "source": "Google News SE: varsel"
+        },
+        {
+          "title": "Varsel på Volvo kan få efterverkningar i Göteborg - Omni – Alla nyheter. Alla perspektiv.",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ydF82SUpuUURZeU54M2xvOFJ0blpwSFpjdVU4YXRlVV9ZN0szNzBiTUNkancyZTJCNGFLbmZpMkNTelZrWGxDdW9tZE1xMThxeElRNENPYS1XaUFfZHdwM1BhZXBJZW9ENlF6UjNLbWIza2xlTC10MTFRUXppV2s?oc=5",
+          "date": "2026-10-30",
+          "source": "Google News SE: varsel"
+        }
+      ],
+      "title_en": "No new layoffs at Volvo. But the number of consultants needs to become zero."
     },
     {
       "company": "Novo Nordisk",
@@ -228,20 +240,14 @@
       "city": "København",
       "type": "layoff",
       "jobs_affected": null,
-      "title": "Novo Nordisk Announces Fresh Job Cuts in Denmark Amid Intensifying GLP-1 Competition. How to Play NVO Stock Here. - Barchart.com",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTm5IVm81dzZ5SDA5dl9LNGpGWFdmX0ZMYXBVZDZTWXdCb09RTThfbUl1NDJXVVIyeEhIN3FyLUJxRkVXSUlESzlzYXhVNURYM0lYNU9xQ09qY3lPZzRybGhNcFZKMHVxR0MwNVFkMklzd0ZRZlVGMGhyUkZ5QlZTU0h1eGE1YVQ4c3hIQnFGM2hPUHNrTUxBVE5kaU1sSUhQdFRYMV9Ia2dKd09DMHZfMldJdy1TLTlKU0ZuUVZwZkhGYW5xMU9iSEppR2RrY2RBdU9wQkxCejZWSWdOb2doQzVrWTFzS0I4ektJ?oc=5",
+      "title": "Novo Nordisk Announces Fresh Job Cuts in Denmark Amid Intensifying GLP-1 Competition. How to Play NVO Stock Here. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcU5vNjJEdktRSE4yY2s2OEVmeDdMQ1ZEdllBaTZHX3dUVkNXc0NxSVFkbV94UHpZckFleTRpVDh5TE1pOFY1bHZkT3M1Ti13b3FQb3dXUlA5YnJtMF8tSTQzb0s4X1d0czZWUUkzakJ6REMwZTdTOHlhRTBZcTBDejdPWV8?oc=5",
       "date": "2026-12-03",
       "sources": [
         {
-          "title": "Novo Nordisk Announces Fresh Job Cuts in Denmark Amid Intensifying GLP-1 Competition. How to Play NVO Stock Here. - Barchart.com",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTm5IVm81dzZ5SDA5dl9LNGpGWFdmX0ZMYXBVZDZTWXdCb09RTThfbUl1NDJXVVIyeEhIN3FyLUJxRkVXSUlESzlzYXhVNURYM0lYNU9xQ09qY3lPZzRybGhNcFZKMHVxR0MwNVFkMklzd0ZRZlVGMGhyUkZ5QlZTU0h1eGE1YVQ4c3hIQnFGM2hPUHNrTUxBVE5kaU1sSUhQdFRYMV9Ia2dKd09DMHZfMldJdy1TLTlKU0ZuUVZwZkhGYW5xMU9iSEppR2RrY2RBdU9wQkxCejZWSWdOb2doQzVrWTFzS0I4ektJ?oc=5",
+          "title": "Novo Nordisk Announces Fresh Job Cuts in Denmark Amid Intensifying GLP-1 Competition. How to Play NVO Stock Here. - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcU5vNjJEdktRSE4yY2s2OEVmeDdMQ1ZEdllBaTZHX3dUVkNXc0NxSVFkbV94UHpZckFleTRpVDh5TE1pOFY1bHZkT3M1Ti13b3FQb3dXUlA5YnJtMF8tSTQzb0s4X1d0czZWUUkzakJ6REMwZTdTOHlhRTBZcTBDejdPWV8?oc=5",
           "date": "2026-12-03",
-          "source": "Google News: Denmark job cuts"
-        },
-        {
-          "title": "Key facts: BofA Securities Downgrades Novo Nordisk; Denmark Job Cuts - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeDZCZDE5S0hJcXE1RkhjZ0hYMnJkalJqTW9ZR01lR1l6d2o0TjB4NC1Jb1lrU0dDVndzQWpQd2ZtNzdwcnZWN19EVEl2dzF4czByWEtlVHJ1OEFXMGFqWjFyVjl2enloQ0llWk5JalhyR04zUnNGMlRBWm9UbDY3QVRqUkVhU1o5eFJkOF9PSzd3UFdJRVBfV3B6VUYxWTZNTXB2UmFUMEtGQW5uRGU2SWZMLTMySDN5UWtEREdBM1JkbUliU2lj?oc=5",
-          "date": "2026-12-02",
           "source": "Google News: Denmark job cuts"
         },
         {
@@ -257,13 +263,13 @@
           "source": "Google News: Denmark layoffs"
         },
         {
-          "title": "Novo Nordisk Layoffs Add to Denmark’s Mounting Economic Anxieties - Bloomberg.com",
+          "title": "Novo Nordisk Layoffs Add to Denmark’s Mounting Economic Anxieties - Bloomberg",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNnBSaDNoaG5CS09Jb1FmZF8yWG1qaGhmcFF5S3FqSTBBMmVWYmZLZGVFQ2NVbFNxeHhXS3dmdk1UWncyTzFRbUs1RF90VlVRTVVSMGtsTVI2WDdZQVVxNVA4cWhnbEotVGxXcVFtY0FuLVF4UjdUbzBnLUJSU0lFUzI0aEppQy1ubkZzWGg1S1p1SmZWcG8wbUVHTHM1SDRtb19DRFJsXzhBNFk?oc=5",
           "date": "2026-02-20",
-          "source": "Google News: Denmark layoffs"
+          "source": "Google News: Sweden layoffs"
         },
         {
-          "title": "Novo Nordisk Layoffs Add Fuel to Denmark's Economic Anxieties - Bloomberg",
+          "title": "Novo Nordisk Layoffs Add Fuel to Denmark's Economic Anxieties - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUXRhSmsyZktpNkJEQjFvbGRlall4Zy1INTFhTGc5REsxSXByYTBveEJMQUwxYTRkLU9pWUFyX2ZNM2hqV2xySWVESzFOS0s4eHRhRnZzakNwY1dOQXB0N1BlVnZadzNIYnp2a0ZkaEljR0k2ZlNuS19uTzNQeWluRjVTdmtja05GeURoYkZaOUJmZXplc1FvbXFuZVBaejd4UGpDTjJjdFNnQ2Jvc2VmYXVB?oc=5",
           "date": "2026-02-19",
           "source": "Google News: Denmark layoffs"
@@ -287,80 +293,99 @@
           "source": "Google News: Denmark layoffs"
         }
       ],
-      "title_en": "Novo Nordisk announces fresh job cuts in Denmark amid GLP-1 competition"
+      "title_en": "Novo Nordisk announces fresh job cuts in Denmark amid intensifying GLP-1 competition"
     },
     {
-      "company": "Volvo Cars",
+      "company": "SAP",
       "country": "Sweden",
-      "city": "Göteborg",
+      "city": null,
       "type": "layoff",
       "jobs_affected": null,
-      "title": "Flera varsel efter Volvo Cars kris: \"Vi är oroliga\" - Dagens PS",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaDNHSHpYcmFIZVM1R0pHZTBIYlhLeEJSNk5wVHplTWllM1RzSmRobGpDRG0zSnNnOW1RMndtVXVaOU9lZU1pajVDam4tOUF4Mnc5X2NfczZmM0twVFRyWm54Z2tZd0oyaVI5aTlkLUhNVXpLOFExRXZyZ0I3WFRlU25DbGN4WUNuaWxrU1Zn?oc=5",
-      "date": "2026-11-25",
+      "title": "SAP-aktien efter nya 10 000 uppsägningar: köp eller sälj? - Invezz",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRG9iUWoyb0ZZM3VzS05FVUJQWHBZMXE3Y1FfQU9LaF9ibGpzZF9oa2VyeG44R3pZeUFFUTFRLUNyeDVSU3dvOUw0V21pWnQ3LTY0OWZJd1lnbnEtSWw0ZVExelVmem9fWHJzYlc5WnNxU01veGphZEs1RXd0TkprQWw3SFVLZGVSNVlOcGJSZzNjUzg0TWVLOWgzTlRGdw?oc=5",
+      "date": "2026-11-27",
       "sources": [
         {
-          "title": "Flera varsel efter Volvo Cars kris: \"Vi är oroliga\" - Dagens PS",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaDNHSHpYcmFIZVM1R0pHZTBIYlhLeEJSNk5wVHplTWllM1RzSmRobGpDRG0zSnNnOW1RMndtVXVaOU9lZU1pajVDam4tOUF4Mnc5X2NfczZmM0twVFRyWm54Z2tZd0oyaVI5aTlkLUhNVXpLOFExRXZyZ0I3WFRlU25DbGN4WUNuaWxrU1Zn?oc=5",
-          "date": "2026-11-25",
-          "source": "Google News SE: varsel"
-        },
-        {
-          "title": "Volvo cars i kris – leder till varsel i Sjuhärad - Borås Tidning",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfZGptVl9Lb2NxN0h2b1gwY2NOQjhPLURmWWlHNENVSmdWazgtZnh2UFVCVXR5cUhHaVE4cVVpckIwNVJOYm91d1hUQkFoRzlCMmw0QW5TYnhfWE9sRkFoam9zejhWdUUxU0xhWFp0MFNGUXZL?oc=5",
-          "date": "2026-10-06",
-          "source": "Google News SE: varsel"
-        },
-        {
-          "title": "Globalt anställningsstopp för Volvo Cars - Evertiq",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQclB3RTJNZENvM0dMYm9HNjZzM1Q3UnRhYTY0MDJsalBXa25uRnNmbHViVWN1Rk91ei03LVpNRHpJQXRxOEx1b1ptYmNVZ1Y2Y2l0ZV9kNlJpcmh4dWJXQVVsM2RQQWJMcXJrOVl0aWxmRzIyemtfRUxjU0E1c0VFdA?oc=5",
-          "date": "2026-10-02",
-          "source": "Google News SE: anställningsstopp"
-        },
-        {
-          "title": "Volvo Cars på ny bottennivå – inför anställningsstopp - EFN",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81Z1FhWHBPVzRnQUMxLThIXzFiS2c1WXhNUUVtand3dVVwc1pLb1c1QVBOYU1NYy1IczFsbFZUTjZudWNwUGVkOW4wT0c1NFc2WnhLZk1fdzBYVWVwMFBFWC1oTWM3QmV2QXVTRWFsdUktSnJT?oc=5",
-          "date": "2026-09-29",
-          "source": "Google News SE: anställningsstopp"
-        },
-        {
-          "title": "Volvo Cars inför anställningsstopp för tjänstemän - Göteborgs-Posten",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQkhsRVhqR3YwVUV5eEhQcE1rVmthbURtNGhtQllWbWZ0cjd4Tm5kQmNJZmxBMjJLSGo2Z0wyUUFpamxhUEptV3llaHlXT0l1Q1RfYVZOcFM2NGNLSjlrQ3kyak1ULVVydmpfaWd3OWtOdmotdDdRdG5BS2puSEw1V1J0d2swX3VoUEJZeTJYT0Z4OFZEblo3ZGEzZi1qc2pWejRqWklEVUdtWjlBaVdSeFpR?oc=5",
-          "date": "2026-09-29",
-          "source": "Google News SE: anställningsstopp"
-        },
-        {
-          "title": "Volvo Cars inför globalt anställningsstopp för tjänstemän - nyteknik",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMnhoTmRRZzhqUG5hdmFTeHhScGhXNklGZWp4OWtlQnh1RGQwWFZraEE5Y1NxSjU1aHBjVS0tN2hjdXlpSnJRNGw3eEVOaVZCV1hpV0FiTkJPd3FpM0dwRmlOVTBtZWpuTTRoLW9VNlRZdlFhelFqR0VMSzJZa0t6X2lLMGR2WkowZDIyN2c3R1lNZUlDUlVqbXdRaVBuNnNIbE9CdHFR?oc=5",
-          "date": "2026-09-29",
-          "source": "Google News SE: anställningsstopp"
-        },
-        {
-          "title": "Volvo Cars pressas på nyckelmarknader – inför anställningsstopp - Affärsvärlden",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZk1oSF90cnVPTkpFUmVSVkJRVkI1dTBCTWFlTUFwOWpHb3JjVU5NbXhlTDhPeWRMVGhTX0stLVdfcmdfblpEVTNsWGxOMEY5ZnhzVGo2d1B3UWhtY19xYkRZQ2huNGRRX1pZRUFleEdubk0tQ1ROQ3pweUNWc1RCdVkzVHVIRUlabkwxTF9YQ1JqLUhMdkJNdEhiaV9FWURn?oc=5",
-          "date": "2026-09-29",
-          "source": "Google News SE: anställningsstopp"
-        },
-        {
-          "title": "Volvo Cars inför globalt anställningsstopp - DI",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyOU9NaXdfaW5HZzkxS0tmTEswVElCYWdoSkd6Sk1FOW4xaFpqX1FWZDJoUGQydUowSHF4OUM5akdlQjdwM2Z1akhVNlhaLXR4SnFJeEpUZUJiWkJRTWtGSVhURFdhMndrMDV2b3hEODZVUEhvaHlmTQ?oc=5",
-          "date": "2026-09-29",
-          "source": "Google News SE: anställningsstopp"
-        },
-        {
-          "title": "Volvo Cars inför anställningsstopp för tjänstemän - Metal Supply",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRWZtQmtLRHNmUE11YUFjLTBPTUFyazZSZTIyclFQSzVpRHVJNTZESmRLaVhDRUNQUnZ0RTJTc1ltS2M5SkV4VXdtQ0NldVNqLUdGb2NKT2JTY2tfV0F1Ym5KcGl3OWRBQUNaUXNWc2hsSExrNGNNRE1PdGZCVjFEX2tIalJZcGxlU0NMRGx4c3lOX2o5MUJJV3Y5T1lraExhLTI2ZmRyRTNuQQ?oc=5",
-          "date": "2026-09-29",
-          "source": "Google News SE: anställningsstopp"
-        },
-        {
-          "title": "Volvo Cars inför anställningsstopp - https://www.motormagasinet.se/",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSjk5X0o1S2RCbzNNS0ZFbjJwbEwwYzVXT0FpVjFLWS1HRExIZ1J0RGlfcU5JSXJacllJV3JXOVpfaU5sMzM3aTRXMG5XX3VvZ3BkWWQxN0VWQ2hwd1RGX0xndzVmYWpPZUpIQjVCY3htYWh1dlMxb3FocEl0blltTGFQUDRrTjRsUjJHcDdR?oc=5",
-          "date": "2026-09-29",
-          "source": "Google News SE: anställningsstopp"
+          "title": "SAP-aktien efter nya 10 000 uppsägningar: köp eller sälj? - Invezz",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRG9iUWoyb0ZZM3VzS05FVUJQWHBZMXE3Y1FfQU9LaF9ibGpzZF9oa2VyeG44R3pZeUFFUTFRLUNyeDVSU3dvOUw0V21pWnQ3LTY0OWZJd1lnbnEtSWw0ZVExelVmem9fWHJzYlc5WnNxU01veGphZEs1RXd0TkprQWw3SFVLZGVSNVlOcGJSZzNjUzg0TWVLOWgzTlRGdw?oc=5",
+          "date": "2026-11-27",
+          "source": "Google News SE: uppsägningar"
         }
       ],
-      "title_en": "Multiple warnings after Volvo Cars crisis: 'We are worried'"
+      "title_en": "SAP stock after new 10,000 layoffs: buy or sell?"
+    },
+    {
+      "company": "IKEA",
+      "country": "Sweden",
+      "city": "Uppsala",
+      "type": "layoff",
+      "jobs_affected": null,
+      "title": "Vändningen efter IKEA:s varsel – nästan 200 fick behålla jobbet - Ehandel.se",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ1kwNVdwVWhHUkxqSXJvVVc0UjBlRjBQeHptXzJFREl0UzZUeGRkcjJsRFJmWGZTNjMwNTk0aUhMaDF4TjdlTGx2OGxnNGR5ZkU1WEk0VTR5SzF5RnhRVks1MnZQMmZRdnBQVWs1RnVvbllLazItMlVGRzRsZGJmVkNmMDZ3eldxbnJR?oc=5",
+      "date": "2026-11-27",
+      "sources": [
+        {
+          "title": "Vändningen efter IKEA:s varsel – nästan 200 fick behålla jobbet - Ehandel.se",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ1kwNVdwVWhHUkxqSXJvVVc0UjBlRjBQeHptXzJFREl0UzZUeGRkcjJsRFJmWGZTNjMwNTk0aUhMaDF4TjdlTGx2OGxnNGR5ZkU1WEk0VTR5SzF5RnhRVks1MnZQMmZRdnBQVWs1RnVvbllLazItMlVGRzRsZGJmVkNmMDZ3eldxbnJR?oc=5",
+          "date": "2026-11-27",
+          "source": "Google News SE: varsel"
+        },
+        {
+          "title": "Varsel på Ikea i Älmhult och Uppsala - TV4 Nyheterna",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc18xTUxrbDNKQTRJRGZMOW5tNTU1MkVUNG9aMjlQdTJoYktoNlk4UEc4bUllRGhwcFZjMFRJQXdRdFFmTFBhMnVsYXFwSXFuRU1PUkozSy01YWlfY2haQTN4Rm9PZ0lnUHlaaFJ3OHdxMmhyV2gzblBxRXFsakxENzdTTTBOZlNNaFVoeVFITzI2VktIYk8taEFB?oc=5",
+          "date": "2026-10-07",
+          "source": "Google News SE: varsel"
+        },
+        {
+          "title": "Varsel på Ikea i Älmhult och Uppsala - Sydsvenskan",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oQVM3ZmdFRnJsS19CeWVtRGhCY3h4bnNaaHVhMWsydmNJaFRxdFlJTXRtU1dBdlE0LVNHT0h3Nm81LTlQSTBEaDhDWVFYRlk2MHZ3N1NnYmNBM21VbGFSSkl5eWdFVlpvbExtMnJNNUphTGkxSFFjYTlwZw?oc=5",
+          "date": "2026-10-07",
+          "source": "Google News SE: varsel"
+        },
+        {
+          "title": "Varsel på Ikea i Älmhult och Uppsala - Aftonbladet",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd3NrMmlYNmlWRjIwSHpnZ0drTkh3Q0FMNWpoQUZfMlBzWXRoTG9MN0xmdHZ6MDdQa3dLbF8tcmgwZWJMelk0UzdMWnVjTHZTdlhRMjJQZnNXcmNIRTI5LWxtenNyZ1BiTFV2LWlZV0JTcHcyTjctVG5kQmxiNjlMcVVhMmJLemF6QXIw?oc=5",
+          "date": "2026-10-07",
+          "source": "Google News SE: varsel"
+        },
+        {
+          "title": "Varsel på Ikea i Älmhult och Uppsala - Värnamo Nyheter",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sWDJvWFJQaGpSY19aZE9ocllLUTZfTnBVM21VdXlaZW1tM3paWXF4NWtvYk50R0JLZEYxZkFSZ2lIdFh6aFR3VC05NFdsU1RNbVlVSjdEU000dWpXQ0ZGSDk2TGdSUlVCRW02R0ticEJJblVUUmc4?oc=5",
+          "date": "2026-10-07",
+          "source": "Google News SE: varsel"
+        },
+        {
+          "title": "Varsel på Ikea i Älmhult och Uppsala - Svenska Epoch Times",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vblhkSE81UjNHcHVzUjdsMFN1TXl1cnpiTTRZbDJyZzVYekNGU29JZlMxVWF2YTJiV0FLaE9aQklkb2tkZmxYc2FqUUY5SGdvNEdQd3pDTzFWdUpXdk1tS3FzdnNPUWw5YU84TkdOSGRHMDBiYllSMw?oc=5",
+          "date": "2026-10-07",
+          "source": "Google News SE: varsel"
+        },
+        {
+          "title": "Varsel på Ikea - TV4 Nyheterna",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14cnltWVR5VGpXekdoWUpORXdsUURFcGN1S21Na01iRHd3MmJnbVRiNi1DWnVUTGVOUTF0Snk4UEdLcmI3VE1hN3F5cjNmQTk5V3ZpLVRkektFR0k1djY1WDRSODhTNWk3V1ZtSUd4WHluUQ?oc=5",
+          "date": "2026-10-07",
+          "source": "Google News SE: varsel"
+        },
+        {
+          "title": "Varsel på Ikea i Älmhult och Uppsala - Svenska Dagbladet",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BcE9XUklSaEJxSjBjV3R4cVFYOE94YW15YlhuZWZQVXpmcmQ5S0FXTGc5cVJZbjhITllXVlJ1OFB5ekFRZFlhYjNUNHdTMU1tMm9tQUtPb1VIeE9oUTVKYzM0cF8zdUtIX0tORkt3ekZ2Zw?oc=5",
+          "date": "2026-10-07",
+          "source": "Google News SE: varsel"
+        },
+        {
+          "title": "Ikea under immense pressure as layoffs and store closures hit Sweden and US - Interior Daily",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUUYzUU82UEZoMkVWRWRVTEc3TFdnd2U5WWlGTU9Pb2pZcldLMnN0bUZHZ0NreVptSUc4dnUteUJXZkZLMDhRWVhQcGxGZXpKRUhjR1AyN1ZTYVg3WGhpWHhiTDA0clpWaEd6NmlZNDROYlluSzExMVRPeW5yci1YaFZrS0NIR3l3bktwODFJNW1welQtOGZUNjJZR2FJSEhRY3drNWZfMnpmcUdUZVdXa01XZU9zYUNpb2YtLUtzbw?oc=5",
+          "date": "2026-09-17",
+          "source": "Google News: Sweden layoffs"
+        },
+        {
+          "title": "Nya uppsägningar på Ikea - Akademikerförbundet SSR",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82NEk1clVJQWh4UF9MWnFJamd5THp5NEFFTjNydmJoZHRJZVI2ckRRcGk1UDJsN184WEt1bGxYOVNoLTNGeEczQWtISHl2U2RRMUotX1lZUG1seVR1MUpj?oc=5",
+          "date": "2026-05-18",
+          "source": "Google News SE: uppsägningar"
+        }
+      ],
+      "title_en": "The turnaround after IKEA's layoff notice – nearly 200 kept their jobs"
     },
     {
       "company": "Vestas",
@@ -410,65 +435,77 @@
     {
       "country": "Sweden",
       "role": "Data/IT",
-      "vacancies": 49,
-      "share": 32
+      "vacancies": 53,
+      "share": 35
     },
     {
       "country": "Sweden",
       "role": "Yrken med teknisk inriktning",
-      "vacancies": 28,
-      "share": 18
-    },
-    {
-      "country": "Sweden",
-      "role": "Administration, ekonomi, juridik",
-      "vacancies": 19,
-      "share": 12
-    },
-    {
-      "country": "Sweden",
-      "role": "Pedagogik",
-      "vacancies": 19,
-      "share": 12
+      "vacancies": 20,
+      "share": 13
     },
     {
       "country": "Sweden",
       "role": "Hälso- och sjukvård",
-      "vacancies": 17,
-      "share": 11
+      "vacancies": 16,
+      "share": 10
     },
     {
       "country": "Sweden",
-      "role": "Installation, drift, underhåll",
+      "role": "Administration, ekonomi, juridik",
+      "vacancies": 15,
+      "share": 10
+    },
+    {
+      "country": "Sweden",
+      "role": "Pedagogik",
+      "vacancies": 15,
+      "share": 10
+    },
+    {
+      "country": "Sweden",
+      "role": "Försäljning, inköp, marknadsföring",
       "vacancies": 8,
       "share": 5
     },
     {
       "country": "Denmark",
-      "role": "Data Scientist",
+      "role": "AI",
       "vacancies": 15,
-      "share": 34
+      "share": 12
+    },
+    {
+      "country": "Denmark",
+      "role": "Machine Learning",
+      "vacancies": 15,
+      "share": 12
+    },
+    {
+      "country": "Denmark",
+      "role": "Teacher",
+      "vacancies": 15,
+      "share": 12
     },
     {
       "country": "Denmark",
       "role": "Talent Acquisition",
+      "vacancies": 14,
+      "share": 11
+    },
+    {
+      "country": "Denmark",
+      "role": "Data Scientist",
       "vacancies": 13,
-      "share": 30
+      "share": 10
     },
     {
       "country": "Denmark",
       "role": "Electrician",
-      "vacancies": 11,
-      "share": 25
-    },
-    {
-      "country": "Denmark",
-      "role": "Nurse",
-      "vacancies": 5,
-      "share": 11
+      "vacancies": 13,
+      "share": 10
     }
   ],
   "shortages": [],
-  "sources_count": 23,
+  "sources_count": 27,
   "llm": "claude-haiku-4-5"
 }
